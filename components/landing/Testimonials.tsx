@@ -89,9 +89,9 @@ export function Testimonials() {
               <div className="mb-4">
                 <Quote className="h-6 w-6 text-terra/40" />
               </div>
-              <p className="mb-4 text-sm leading-relaxed text-textSecondary">
-                "{testimonial.quote}"
-              </p>
+             <p className="mb-4 text-sm leading-relaxed text-textSecondary">
+  {'"'}{testimonial.quote}{'"'}
+</p>
               <div className="border-t border-white/10 pt-4">
                 <p className="font-medium text-textPrimary">{testimonial.name}</p>
                 <p className="text-xs text-textSecondary">{testimonial.location}</p>
