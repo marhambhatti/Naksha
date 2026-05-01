@@ -1,0 +1,66 @@
+:root {
+  --bg-base: #0e1117;
+  --bg-deep: #070b10;
+  --bg-surface: rgba(255, 255, 255, 0.04);
+  --bg-elevated: rgba(255, 255, 255, 0.08);
+  --terra: #c4704f;
+  --terra-light: #e8956d;
+  --terra-muted: rgba(196, 112, 79, 0.15);
+  --gold: #d4af37;
+  --gold-light: #f0cd5a;
+  --gold-muted: rgba(212, 175, 55, 0.12);
+  --sage: #7d9e8c;
+  --glass-bg: rgba(255, 255, 255, 0.055);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --text-primary: #f0ede6;
+  --text-secondary: rgba(240, 237, 230, 0.6);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text-primary);
+  background: radial-gradient(ellipse 120% 80% at 20% 0%, #1a2535 0%, #0e1117 50%, #0a0f0d 100%);
+  font-family: var(--font-body), sans-serif;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  color: var(--text-primary);
+}
+
+.blueprint-grid {
+  background-size: 28px 28px;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+}
+
+/* Hide scrollbar utility */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

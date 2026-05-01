@@ -1,0 +1,11 @@
+{
+  "nav": {
+    "startBuilding": "Start Building",
+    "explore": "Explore",
+    "dashboard": "Dashboard"
+  },
+  "generator": {
+    "title": "Generate Your Naksha",
+    "disclaimer": "For conceptual visualization only. Consult a licensed architect before construction."
+  }
+}
